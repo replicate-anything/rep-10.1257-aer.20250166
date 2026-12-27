@@ -35,7 +35,7 @@ paper:
   title: "A Welfare Analysis of Policies Impacting Climate Change"
   journal: American Economic Review
   year: 2026   # TBD - README (dated March 2026) predates confirmed AER issue/volume
-  authors: Robert W. Hahn, Nathaniel Hendren, Robert D. Metcalfe, Ben Sprung-Keyser
+  author: "Hahn, Robert W. and Hendren, Nathaniel and Metcalfe, Robert D. and Sprung-Keyser, Ben"
   source_repository:
     - https://github.com/Policy-Impacts/mvpf-climate
     - https://www.openicpsr.org/openicpsr/project/239169/version/V1/view

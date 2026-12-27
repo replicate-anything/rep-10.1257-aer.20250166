@@ -18,6 +18,17 @@ Study `data/` is Pattern B (committed). GitHub is the materials credit and
 gap-fill source for robustness / avgs inputs — not a live fetch step replacing
 the committed OpenICPSR-shaped tree.
 
+## Run
+
+From this study folder. Display uses baked files in `outputs/` (for example `outputs/corr_plot_nudges.png` for `fig_5`):
+
+```r
+library(replicateEverything)
+run_replication("local", "fig_5")
+```
+
+Live Run of some LBD figures still needs Stata. Maintainer monorepo options belong after this local path; see **Running** below.
+
 ## Bake timings (audit timeout fallback)
 
 Successful step bake durations are recorded in
@@ -120,6 +131,8 @@ tests/testthat/             smoke tests (yaml + code links)
 
 
 ## Running
+
+The local path above is enough from this folder. From a monorepo checkout you can also pass the DOI:
 
 ```r
 library(replicateEverything)

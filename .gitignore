@@ -35,3 +35,6 @@ data/3_bootstrap_draws/**
 # Author Stata graph export also writes .wmf; Display uses .png
 data/5_graphs/figures_main/*.wmf
 data/6_tables/tables_main/*
+
+# Local bake/debug probes (not part of the DAG / study contract)
+outputs/_debug_warm/
